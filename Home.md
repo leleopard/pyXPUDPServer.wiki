@@ -35,3 +35,8 @@ while True: # infinite loop - for a real application plan for a 'proper' way to 
 XPUDP.pyXPUDPServer.quit() # exit the server thread and close the sockets
 
 ```
+## Change log
+### v1.1 - 4 Feb 2018
+fixed issue when RREFs are not available if the module is started before XPlane
+
+### v1.0 - Initial release
